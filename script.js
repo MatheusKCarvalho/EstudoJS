@@ -7,7 +7,7 @@
 
  string é um texto, que nem vimos em "Testando a variavel const" isso ja é uma string e o texto tem que ser com aspas ou crase, por que se não o js 
  vai achar que é uma variavel. com isso você pode usar as aspas " ou ' não importa, porem com aspas vc não pode pular linha, com crase, vc pode, 
- e com crase voce pode colocar coisas em js, ex: console.log(`Essa cidade é grande, possui ${habitantes} Habitantes`) esse ${habitantes} vem de um const do js
+ e com crase voce pode colocar coisas em js, ex: console.log(`Essa cidade é grande, possui ${habitantes} Habitantes`) esse ${habitantes} vem de uma const que eu criei no js (criado na aula3)
 
  number é um numero, que nem vimos em "10" e vc pode usar operadores aritméticos
 
